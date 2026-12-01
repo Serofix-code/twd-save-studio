@@ -2,9 +2,31 @@
 
 A browser-based save editor for **The Walking Dead: The Telltale Definitive Series** (PC). You choose what happened in each episode, mark episodes as finished, or create new save slots. The game then reads those choices as if you had played them that way.
 
-**Use it online:** open the GitHub Pages site for this repo. **Use it offline:** run `run-local.bat`.
+**Desktop app (recommended):** download `TWD Save Studio.exe` from [Releases](https://github.com/Serofix-code/twd-save-studio/releases/latest) and run it. No install is needed.
+**Use it online:** open the [GitHub Pages site](https://serofix-code.github.io/twd-save-studio/). **Use it offline:** run `run-local.bat`.
 
-Your save files are processed in your browser and never uploaded anywhere.
+Your save files stay on your PC. Nothing is uploaded anywhere.
+
+## Desktop app
+
+The .exe uses the same editor and adds three things:
+
+- **Finds your saves on its own.** It looks in `Documents\Telltale Games\The Walking Dead Definitive` (OneDrive-redirected Documents included), loads every slot at startup, and saves straight back. Before each save it copies the original files to `TWD Save Studio backups\<date>`.
+- **Shows a picture next to each choice.** The pictures come from your own copy of the game: the app finds the install through Steam, reads the game's `.ttarch2` archives and converts the textures. The app ships none of the game's art. It caches the pictures in `%LOCALAPPDATA%\TWD Save Studio\images`.
+  - A choice gets its own picture when the game has one for it on a stats screen. That covers Season 1 Episode 1, A New Frontier and The Final Season.
+  - Other choices show artwork for their episode, drawn greyed out so you can tell the two apart. The game has no picture for those exact choices; Episode 2's leg-chopping choice is one example.
+- **Remembers folders.** Use **Change save folder** or **Locate game** if your setup is unusual.
+
+Windows SmartScreen may warn about an unsigned app. Click *More info → Run anyway*. The app needs the Microsoft Edge WebView2 runtime, which Windows 10/11 already include.
+
+Build it yourself:
+
+```
+python -m pip install -r desktop/requirements.txt
+python desktop/build.py
+```
+
+The output is `dist/TWD Save Studio.exe`. `desktop/ttarch.py` holds the archive reader (Telltale's Blowfish variant plus zlib chunks) and the texture decoder (BC1–BC5 via Pillow). `data/images.json` maps each choice to a texture name in the game's archives.
 
 ## What it can do
 
@@ -52,4 +74,4 @@ Every file type the editor writes round-trips byte-for-byte on real saves. Seaso
 
 ## Disclaimer
 
-Fan-made and unofficial. Not affiliated with Skybound, Telltale or AMC. No game files or assets are included. The catalog contains only choice names and dialog-node IDs.
+Fan-made and unofficial. Not affiliated with Skybound, Telltale or AMC. No game files or assets are included: the catalog contains only choice names and dialog-node IDs, and the image map contains only texture names. The desktop app reads the pictures from your own installed copy of the game.

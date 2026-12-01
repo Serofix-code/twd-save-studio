@@ -1,3 +1,8 @@
 .local-saves/
 __pycache__/
 *.pyc
+.local-test/
+build/
+dist/
+*.spec.bak
+build.log

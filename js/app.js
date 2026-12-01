@@ -8,6 +8,16 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;'
 
 const state = { files: new Map(), dir: null, slots: [], current: null, filter: 'all', q: '', snapshot: new Map(), dict: null };
 
+// Desktop app (pywebview): auto-detects folders, saves natively and shows the game's choice artwork.
+const DESKTOP = new URLSearchParams(location.search).has('desktop');
+const desk = { api: null, info: null, images: null, cache: new Map() };
+function desktopApi() {
+  return new Promise(res => {
+    if (window.pywebview?.api?.detect) return res(window.pywebview.api);
+    window.addEventListener('pywebviewready', () => res(window.pywebview.api), { once: true });
+  });
+}
+
 // ---------------------------------------------------------------- boot
 init().catch(e => toast('Could not start: ' + e.message, true));
 async function init() {
@@ -29,7 +39,77 @@ async function init() {
   document.addEventListener('drop', e => { e.preventDefault(); if (e.dataTransfer.files.length) loadFileList(e.dataTransfer.files, null); });
   window.addEventListener('beforeunload', e => { if (dirtySlots().length) { e.preventDefault(); e.returnValue = ''; } });
   if (!window.showDirectoryPicker) $('#saveFolder').hidden = true;
+  if (DESKTOP) await initDesktop();
 }
+
+async function initDesktop() {
+  document.body.classList.add('desktop');
+  desk.api = await desktopApi();
+  try { desk.images = await (await fetch('data/images.json')).json(); } catch { desk.images = null; }
+  $('#openFolder').onclick = async () => { const p = await desk.api.choose_save_folder(); if (p) await loadDesktop(p); };
+  $('#openFiles').hidden = true;
+  $('#openFolder').textContent = 'Change save folder';
+  desk.info = await desk.api.detect();
+  if (desk.info.saveDir) await loadDesktop(desk.info.saveDir, true);
+  else { $('#openFolder').textContent = 'Find save folder'; toast('Could not find your save folder automatically. Click "Find save folder".', true); }
+  renderFolderStatus();
+}
+
+async function loadDesktop(path, auto) {
+  const r = await desk.api.read_saves(path);
+  if (r.error) { toast(r.error, true); return; }
+  const files = new Map(Object.entries(r.files).map(([n, b]) => [n, b64ToBytes(b)]));
+  await loadFiles(files, { desktop: true, path: r.folder, name: r.name }, auto);
+  $('#openFolder').textContent = 'Change save folder';
+}
+
+function renderFolderStatus() {
+  if (!DESKTOP) return;
+  const el = $('#folderStatus');
+  const saves = state.dir?.path;
+  const pics = desk.info?.gameDir ? 'Choice pictures come from your game install.' : 'Game folder not found, so choice pictures are off.';
+  el.innerHTML = `${saves ? `<b>Save folder</b><br>${esc(saves)} (${state.files.size} files)<br>` : ''}
+    <span class="desk-links">${saves ? '<a href="#" data-act="open">Open in Explorer</a> · <a href="#" data-act="reload">Reload</a><br>' : ''}
+    ${esc(pics)} ${desk.info?.gameDir ? '' : '<a href="#" data-act="game">Locate game</a>'}</span>`;
+  el.querySelectorAll('a[data-act]').forEach(a => a.onclick = async e => {
+    e.preventDefault();
+    if (a.dataset.act === 'open') desk.api.open_folder(saves);
+    if (a.dataset.act === 'reload') await loadDesktop(saves);
+    if (a.dataset.act === 'game') {
+      const r = await desk.api.choose_game_folder();
+      if (r?.error) return toast(r.error, true);
+      if (r) { desk.info = await desk.api.detect(); renderFolderStatus(); if (state.current) renderPanel(); }
+    }
+  });
+}
+
+// ---------------------------------------------------------------- choice pictures (desktop)
+const hasThumbs = () => DESKTOP && desk.images && desk.info?.gameDir;
+function imageFor(id, origin, ep, value) {
+  const I = desk.images, e = I.choices[id];
+  if (e?.options) { if (e.options[value]) return { name: e.options[value], exact: true }; }
+  else if (e?.image) return { name: e.image, exact: true };
+  const n = I.episodes[`${origin}|${ep}`] || I.seasons[origin];
+  return n ? { name: n, exact: false } : null;
+}
+function thumbHtml(id, origin, ep, value) {
+  if (!hasThumbs()) return '';
+  const im = imageFor(id, origin, ep, value); if (!im) return '';
+  const kind = desk.images.images[im.name]?.kind || 'decision';
+  const tip = im.exact ? "Picture from the game's choice screen" : 'Episode artwork. The game has no picture for this exact choice.';
+  return `<div class="thumb ${im.exact ? '' : 'generic'} ${kind}" data-img="${im.name}" data-kind="${kind}" title="${esc(tip)}"></div>`;
+}
+function hydrateThumbs(root) {
+  if (!hasThumbs() || !root) return;
+  root.querySelectorAll('.thumb[data-img]:not(.loaded)').forEach(async el => {
+    const name = el.dataset.img;
+    if (!desk.cache.has(name)) desk.cache.set(name, desk.api.image(name, el.dataset.kind));
+    const url = await desk.cache.get(name);
+    if (url) { el.style.backgroundImage = `url("${url}")`; el.classList.add('loaded'); } else el.classList.add('missing');
+  });
+}
+function bytesToB64(b) { let s = ''; for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000)); return btoa(s); }
+function b64ToBytes(s) { const bin = atob(s), out = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out; }
 
 // ---------------------------------------------------------------- loading
 async function openFolder() {
@@ -50,14 +130,15 @@ async function loadFileList(list, dir) {
   await loadFiles(files, dir);
 }
 
-async function loadFiles(files, dir) {
+async function loadFiles(files, dir, auto) {
   if (dirtySlots().length && !confirm('You have unsaved changes. Load another folder and lose them?')) return;
   state.files = files; state.dir = dir;
   state.slots = await M.loadSlots(files);
   state.current = null;
   $('#folderStatus').textContent = dir ? `Folder: ${dir.name} (${files.size} save files)` : `${files.size} save files loaded (download mode)`;
+  renderFolderStatus();
   if (!state.slots.length) toast('No Walking Dead save slots found here. Pick the "The Walking Dead Definitive" folder.', true);
-  else { toast(`Loaded ${state.slots.length} save slot${state.slots.length > 1 ? 's' : ''}.`); selectSlot(state.slots.find(s => s.bundle) || state.slots[0]); }
+  else { toast(`${auto ? 'Found your saves automatically. L' : 'L'}oaded ${state.slots.length} save slot${state.slots.length > 1 ? 's' : ''}.`); selectSlot(state.slots.find(s => s.bundle) || state.slots[0]); }
   renderSlots(); updateSavebar();
   document.getElementById('editor').scrollIntoView();
 }
@@ -136,7 +217,8 @@ function renderPanel() {
       for (const c of list) {
         const v = M.getText(s, c), was = state.snapshot.get(s)?.get('t:' + c.key);
         const opts = [...c.options]; if (v != null && !opts.includes(v)) opts.push(v);
-        html += `<div class="choice ${v !== was ? 'changed' : ''}"><div><div class="label">${esc(c.label)}</div>${c.label !== c.key ? `<div class="sub">${esc(c.key)}</div>` : ''}</div>
+        const th = thumbHtml(c.key, 'wd1', c.episode, v);
+        html += `<div class="choice ${v !== was ? 'changed' : ''} ${th ? 'has-thumb' : ''}">${th}<div><div class="label">${esc(c.label)}</div>${c.label !== c.key ? `<div class="sub">${esc(c.key)}</div>` : ''}</div>
           <div class="seg" data-text="${esc(c.key)}">${opts.map(o => `<button data-v="${esc(o)}" class="${o === v ? 'on' : ''}">${esc(pretty(o))}</button>`).join('')}</div></div>`;
       }
       html += `</div>`;
@@ -165,6 +247,7 @@ function renderPanel() {
   }
   p.innerHTML = html;
   if (M.hasEvents(s)) renderChoices();
+  hydrateThumbs(p);
   bindPanel();
 }
 
@@ -183,12 +266,14 @@ function renderChoices() {
       if (c.alts) seg = [[true, 'Yes'], [false, 'No']].map(([x, l]) => `<button data-v="${x}" class="${v === x ? 'on' : ''} ${x ? '' : 'none'}">${l}</button>`).join('');
       else seg = Object.keys(c.options).map(o => `<button data-v="${esc(o)}" class="${v === o ? 'on' : ''}">${esc(pretty(o))}</button>`).join('')
         + `<button data-v="" class="none ${v === null ? 'on' : ''}">Not set</button>`;
-      html += `<div class="choice ${v !== was ? 'changed' : ''}"><div><div class="label">${esc(c.label)}</div></div>
+      const th = thumbHtml(c.id, c.origin, c.episode, v);
+      html += `<div class="choice ${v !== was ? 'changed' : ''} ${th ? 'has-thumb' : ''}">${th}<div><div class="label">${esc(c.label)}</div></div>
         <div class="seg" data-event="${esc(c.id)}">${seg}</div></div>`;
     }
     html += `</div>`;
   }
   el.innerHTML = html;
+  hydrateThumbs(el);
   el.querySelectorAll('.seg[data-event]').forEach(seg => seg.querySelectorAll('button').forEach(b => b.onclick = () => {
     const c = M.eventChoicesFor(s.season).find(x => x.id === seg.dataset.event);
     const raw = b.dataset.v;
@@ -247,6 +332,16 @@ async function saveToFolder() {
   if (!state.dir) return downloadZip();
   let files;
   try { files = collectChanges(); await verify(files); } catch (e) { toast('Not saved: an edited file failed its check (' + e.message + ').', true); return; }
+  if (state.dir.desktop) {
+    const payload = {}; for (const [n, b] of files) payload[n] = bytesToB64(b);
+    const r = await desk.api.write_saves(state.dir.path, payload);
+    if (r.error) { toast('Save failed: ' + r.error, true); return; }
+    for (const [name, bytes] of files) state.files.set(name, bytes);
+    dirtySlots().forEach(s => { M.markClean(s, files); state.snapshot.set(s, snapshotOf(s)); });
+    renderSlots(); renderPanel(); updateSavebar(); renderFolderStatus();
+    toast(`Saved ${files.size} file${files.size === 1 ? '' : 's'}. Backup: ${r.backupName}`);
+    return;
+  }
   try {
     if ((await state.dir.requestPermission({ mode: 'readwrite' })) !== 'granted') throw new Error('write permission was not granted');
     const stamp = new Date().toISOString().replace(/[:T]/g, '-').slice(0, 19);

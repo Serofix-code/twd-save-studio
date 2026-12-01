@@ -1,0 +1,555 @@
+{
+ "choices": {
+  "DougCarley Saved": {
+   "image": "ui_menu_stats_101_decision_5"
+  },
+  "Episode 301 - Chose Tripp": {
+   "image": "ui_stat_301_04b"
+  },
+  "Episode 301 - Shot Rufus": {
+   "image": "ui_stat_301_02a"
+  },
+  "Episode 301 - Stayed with Clementine": {
+   "image": "ui_stat_301_05a"
+  },
+  "Episode 302 - Told Off David": {
+   "image": "ui_stat_302_01a"
+  },
+  "Episode 303 - Gave AJ Shot": {
+   "image": "ui_stat_303_02a"
+  },
+  "Episode 303 - Went to Safe House": {
+   "image": "ui_stat_303_05b"
+  },
+  "Episode 304 - Coupled with Kate": {
+   "image": "ui_stat_304_03b"
+  },
+  "Episode 304 - Shot Joan": {
+   "image": "ui_stat_304_05a"
+  },
+  "Episode 304 - Silent with Kate": {
+   "image": "ui_stat_304_03a"
+  },
+  "Episode 304 - Who Killed Lingard": {
+   "options": {
+    "Clementine": "ui_stat_304_02d",
+    "Javier": "ui_stat_304_02b"
+   }
+  },
+  "Episode 401 - Appealed to Louis": {
+   "image": "ui_stat_401_05b_character"
+  },
+  "Episode 401 - Attacked Abel": {
+   "image": "ui_stat_401_04b_character"
+  },
+  "Episode 401 - Killed Zombie Couple": {
+   "image": "ui_stat_401_01a_character"
+  },
+  "Episode 402 - Lilly Shot Louis": {
+   "image": "ui_stat_402_02a_character"
+  },
+  "Episode 402 - Saved Violet": {
+   "image": "ui_stat_402_05b_character"
+  },
+  "Episode 403 - Killed Lilly": {
+   "image": "ui_stat_403_05a_character"
+  },
+  "Episode 403 - Let AJ Attack Dorian": {
+   "image": "ui_stat_403_04b_character"
+  },
+  "Episode 403 - Lilly Choice": {
+   "options": {
+    "Shoot": "ui_stat_403_05a_character"
+   }
+  },
+  "Gave Irene Gun": {
+   "image": "ui_menu_stats_101_decision_4"
+  },
+  "Lied To Hershel": {
+   "image": "ui_menu_stats_101_decision_1"
+  },
+  "ShawnDuck Choice": {
+   "image": "ui_menu_stats_101_decision_2"
+  },
+  "Sided With Kenny": {
+   "image": "ui_menu_stats_101_decision_3"
+  }
+ },
+ "episodes": {
+  "wd1|101": "concept_101hershalfarm",
+  "wd1|102": "concept_102dairyfarm",
+  "wd1|103": "concept_103motorinn",
+  "wd1|104": "concept_104crawfordschool",
+  "wd1|105": "concept_105riverstreetrooftops",
+  "wd1|106": "concept_106truckstop",
+  "wd2|201": "concept_201cabinexterior",
+  "wd2|202": "concept_202lodge",
+  "wd2|203": "concept_203hardwarestoreexterior",
+  "wd2|204": "concept_204warmemorial",
+  "wd2|205": "concept_205snowstorm"
+ },
+ "images": {
+  "concept_101hershalfarm": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_102dairyfarm": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_103motorinn": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_104crawfordschool": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_105riverstreetrooftops": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_106truckstop": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_201cabinexterior": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_202lodge": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_203hardwarestoreexterior": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_204warmemorial": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_205snowstorm": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_300charactersjavi": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_400boardingschoolexterior": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "concept_mcharactersmichonne": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "concept"
+  },
+  "ui_menu_stats_101_decision_1": {
+   "archive": "WDC_pc_MenuSeason1_txmesh",
+   "kind": "mask"
+  },
+  "ui_menu_stats_101_decision_2": {
+   "archive": "WDC_pc_MenuSeason1_txmesh",
+   "kind": "mask"
+  },
+  "ui_menu_stats_101_decision_3": {
+   "archive": "WDC_pc_MenuSeason1_txmesh",
+   "kind": "mask"
+  },
+  "ui_menu_stats_101_decision_4": {
+   "archive": "WDC_pc_MenuSeason1_txmesh",
+   "kind": "mask"
+  },
+  "ui_menu_stats_101_decision_5": {
+   "archive": "WDC_pc_MenuSeason1_txmesh",
+   "kind": "mask"
+  },
+  "ui_stat_301_01a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_01b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_02a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_02b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_03a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_03b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_04a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_04b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_05a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_301_05b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_01a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_01b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_02a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_02b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_02c": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_03a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_03b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_04a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_04b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_05a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_302_05b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_01a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_01b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_02a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_02b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_03a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_03b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_03c": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_03d": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_04a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_04b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_05a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_303_05b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_01a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_01b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_02b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_02c": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_02d": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_03a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_03b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_04a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_04b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_05a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_304_05b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_01a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_01b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_02a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_02b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_03a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_03b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_04a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_04b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_05a": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_305_05b": {
+   "archive": "WDC_pc_MenuSeason3_txmesh",
+   "kind": "decision"
+  },
+  "ui_stat_401_01a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_01b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_02a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_02b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_03a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_03b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_04a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_04b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_05a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_401_05b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_01a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_01b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_01c_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_01d_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_02a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_02b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_04a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_04b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_05a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_402_05b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_01a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_01b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_02a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_02b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_02c_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_04a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_04b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_05a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_403_05b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_02a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_02b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_02c_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_02d_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_03a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_03b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_03c_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_03d_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_05a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_05b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_06a_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  },
+  "ui_stat_404_06b_character": {
+   "archive": "WDC_pc_Menu_txmesh",
+   "kind": "cutout"
+  }
+ },
+ "note": "Texture names inside the game archives. The desktop app extracts them from the local install; no images are shipped.",
+ "seasons": {
+  "wd3": "concept_300charactersjavi",
+  "wd4": "concept_400boardingschoolexterior",
+  "wdm": "concept_mcharactersmichonne"
+ }
+}
