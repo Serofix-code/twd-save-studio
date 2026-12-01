@@ -2,7 +2,7 @@ import * as T from './telltale.js';
 import * as M from './model.js';
 import { makeZip } from './zip.js';
 
-const REPO_URL = 'https://github.com/';
+const REPO_URL = 'https://github.com/Serofix-code/twd-save-studio';
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
