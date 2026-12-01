@@ -1,0 +1,3 @@
+.local-saves/
+__pycache__/
+*.pyc

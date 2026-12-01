@@ -1,0 +1,2754 @@
+{
+ "version": 1,
+ "seasons": [
+  {
+   "id": "wd1",
+   "title": "Season 1 + 400 Days",
+   "episodes": [
+    {
+     "num": 101,
+     "title": "A New Day"
+    },
+    {
+     "num": 102,
+     "title": "Starved for Help"
+    },
+    {
+     "num": 103,
+     "title": "Long Road Ahead"
+    },
+    {
+     "num": 104,
+     "title": "Around Every Corner"
+    },
+    {
+     "num": 105,
+     "title": "No Time Left"
+    },
+    {
+     "num": 106,
+     "title": "400 Days"
+    }
+   ],
+   "kind": "text",
+   "choices": [
+    {
+     "key": "DougCarley Saved",
+     "episode": 101,
+     "label": "Who Lee saved at the drugstore",
+     "options": [
+      "doug",
+      "carley"
+     ]
+    },
+    {
+     "key": "Gave Irene Gun",
+     "episode": 101,
+     "label": "Gave Irene Gun",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Lied To Hershel",
+     "episode": 101,
+     "label": "Lied To Hershel",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "ShawnDuck Choice",
+     "episode": 101,
+     "label": "Who Lee helped at the farm",
+     "options": [
+      "shawn",
+      "duck"
+     ]
+    },
+    {
+     "key": "Sided With Kenny",
+     "episode": 101,
+     "label": "Sided With Kenny",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Chopped Leg",
+     "episode": 102,
+     "label": "Chopped Leg",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Shot Jolene",
+     "episode": 102,
+     "label": "Shot Jolene",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Helped Kill Larry",
+     "episode": 102,
+     "label": "Helped Kill Larry",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Killed St. John Brothers",
+     "episode": 102,
+     "label": "Killed St. John Brothers",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Stole Food From Car",
+     "episode": 102,
+     "label": "Stole Food From Car",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Shot Beatrice",
+     "episode": 103,
+     "label": "Shot Beatrice",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Left Lilly",
+     "episode": 103,
+     "label": "Left Lilly",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Fought Kenny",
+     "episode": 103,
+     "label": "Fought Kenny",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Kill Duck Choice",
+     "episode": 103,
+     "label": "Who ended Duck's suffering",
+     "options": [
+      "lee",
+      "kenny"
+     ]
+    },
+    {
+     "key": "ChristaOmid Choice",
+     "episode": 103,
+     "label": "Who went with Lee / who stayed",
+     "options": [
+      "christa",
+      "omid"
+     ]
+    },
+    {
+     "key": "Weapon Choice",
+     "episode": 103,
+     "label": "Weapon given to Clementine",
+     "options": [
+      "inventory - spanner",
+      "inventory - monkey wrench",
+      "inventory - spike remover"
+     ]
+    },
+    {
+     "key": "Got Punched",
+     "episode": 103,
+     "label": "Got Punched",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Killed Zombie Boy",
+     "episode": 104,
+     "label": "Killed Zombie Boy",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Threatened Or Lied To Vernon",
+     "episode": 104,
+     "label": "Threatened Or Lied To Vernon",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Brought Clementine To Crawford",
+     "episode": 104,
+     "label": "Brought Clementine To Crawford",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Saved Ben",
+     "episode": 104,
+     "label": "Saved Ben",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Hid Bite",
+     "episode": 104,
+     "label": "Hid Bite",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "With Ben",
+     "episode": 104,
+     "label": "With Ben",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "With Christa And Omid",
+     "episode": 104,
+     "label": "With Christa And Omid",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "With Kenny",
+     "episode": 104,
+     "label": "With Kenny",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Cut Off Arm",
+     "episode": 105,
+     "label": "Cut Off Arm",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Lost Temper",
+     "episode": 105,
+     "label": "Lost Temper",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Surrendered Cleaver",
+     "episode": 105,
+     "label": "Surrendered Cleaver",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Killed Campman",
+     "episode": 105,
+     "label": "Killed Campman",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Clementine Shot Lee",
+     "episode": 105,
+     "label": "Clementine shot Lee",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Shot Dan",
+     "episode": 106,
+     "label": "Shot Dan",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Left Eddie",
+     "episode": 106,
+     "label": "Left Eddie",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Left Nate",
+     "episode": 106,
+     "label": "Left Nate",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Lied To Leland",
+     "episode": 106,
+     "label": "Lied To Leland",
+     "options": [
+      "true",
+      "false"
+     ]
+    },
+    {
+     "key": "Killed Stephanie",
+     "episode": 106,
+     "label": "Killed Stephanie",
+     "options": [
+      "true",
+      "false"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wd2",
+   "title": "Season 2",
+   "episodes": [
+    {
+     "num": 201,
+     "title": "All That Remains"
+    },
+    {
+     "num": 202,
+     "title": "A House Divided"
+    },
+    {
+     "num": 203,
+     "title": "In Harm's Way"
+    },
+    {
+     "num": 204,
+     "title": "Amid the Ruins"
+    },
+    {
+     "num": 205,
+     "title": "No Going Back"
+    }
+   ],
+   "kind": "events",
+   "choices": [
+    {
+     "key": "Episode 201 - Asked about Baby",
+     "label": "Asked about Baby",
+     "episode": 201,
+     "origin": "wd2",
+     "alts": [
+      [
+       "72C723FF-3711-47BE-8CD7-E22BD25294A0"
+      ],
+      [
+       "8FB4D816-E291-4F1C-9CE3-CAD53D8E491F"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 201 - Befriended Sarah",
+     "label": "Befriended Sarah",
+     "episode": 201,
+     "origin": "wd2",
+     "alts": [
+      [
+       "4BA0B7C4-65AE-4CAF-A186-E8027C1F146C"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 201 - Gave Victor Water",
+     "label": "Gave Victor Water",
+     "episode": 201,
+     "origin": "wd2",
+     "alts": [
+      [
+       "2B24BFB5-4434-4572-A374-FBD4749C80A9"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 201 - Got Alvin's Help",
+     "label": "Got Alvin's Help",
+     "episode": 201,
+     "origin": "wd2",
+     "alts": [
+      [
+       "E51A612A-18F5-42C2-8E54-03873F3A3AF4"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 201 - Helped Christa",
+     "label": "Helped Christa",
+     "episode": 201,
+     "origin": "wd2",
+     "alts": [
+      [
+       "4F4D112E-DCAC-46FE-8EAC-20E675236391"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 201 - Rescue Choice",
+     "label": "Rescue Choice",
+     "episode": 201,
+     "origin": "wd2",
+     "options": {
+      "Nick": [
+       [
+        "EABF0681-856F-4033-9BB2-359C7DC6FCFA"
+       ]
+      ],
+      "Pete": [
+       [
+        "B5ED46C5-2464-46E1-8220-250788652B86"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 201 - Staying Choice",
+     "label": "Staying Choice",
+     "episode": 201,
+     "origin": "wd2",
+     "options": {
+      "Leave": [
+       [
+        "2F46D5D7-8AD5-452A-9AF6-B61C078F2A5C"
+       ]
+      ],
+      "Maybe": [
+       [
+        "B04E3355-78BC-45B4-8F2E-19BAF2A22021"
+       ]
+      ],
+      "Stay": [
+       [
+        "5B1C47C5-93C8-4766-9DA4-34788A1A6672"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 201 - Stole Watch",
+     "label": "Stole Watch",
+     "episode": 201,
+     "origin": "wd2",
+     "alts": [
+      [
+       "76C2FEB7-8079-496A-9D38-E89000EE700C"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 202 - Alvin Dead",
+     "label": "Alvin Dead",
+     "episode": 202,
+     "origin": "wd2",
+     "alts": [
+      [
+       "3CD5C9A2-0E7A-4B38-AC39-C0214708A1E1"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 202 - Dinner Choice",
+     "label": "Dinner Choice",
+     "episode": 202,
+     "origin": "wd2",
+     "options": {
+      "Kenny": [
+       [
+        "7B439A85-79B8-4FA0-AB27-81FBD6396026"
+       ]
+      ],
+      "Luke": [
+       [
+        "6863B7D0-7409-4473-B4B6-A634DE782801"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 202 - Drank with Nick",
+     "label": "Drank with Nick",
+     "episode": 202,
+     "origin": "wd2",
+     "alts": [
+      [
+       "0BD88F13-524F-4721-B2DB-0A362BDFCD2D"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 202 - Meet Bonnie Choice",
+     "label": "Meet Bonnie Choice",
+     "episode": 202,
+     "origin": "wd2",
+     "options": {
+      "Dangerous": [
+       [
+        "A174FB82-0243-4C37-868C-C55168419322"
+       ]
+      ],
+      "Harmless": [
+       [
+        "40BA2A5B-447A-4B5A-9195-52D239BE3044"
+       ]
+      ],
+      "Silent": [
+       [
+        "A88EB14D-1D23-4115-BF1D-66FE2375786B"
+       ]
+      ],
+      "Weapons": [
+       [
+        "7FC61561-C16C-466B-A1E4-F5A487B7D435"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 202 - Nick Dead",
+     "label": "Nick Dead",
+     "episode": 202,
+     "origin": "wd2",
+     "alts": [
+      [
+       "0FFA15A7-A18B-4C88-812C-962451381E10"
+      ],
+      [
+       "9A5F25AD-9E71-4DF9-B011-5D03272DD5C4"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 202 - Surrendered",
+     "label": "Surrendered",
+     "episode": 202,
+     "origin": "wd2",
+     "alts": [
+      [
+       "7C019B31-C103-4995-B308-DA4A4614756E"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 202 - Told Walter Truth",
+     "label": "Told Walter Truth",
+     "episode": 202,
+     "origin": "wd2",
+     "alts": [
+      [
+       "C66EDE09-EA40-4C55-B21E-8FB3113EF19E"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Chopped Sarita's Arm",
+     "label": "Chopped Sarita's Arm",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "0DA16D1D-28C1-453C-86B4-8BE93597771D"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Got Knocked Out",
+     "label": "Got Knocked Out",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "7CEBD766-537C-4D0F-A28F-7AC030B79D10"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Helped Sarah",
+     "label": "Helped Sarah",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "1E6A0E9C-A8EA-45EC-B7A6-87D22E6EA5BB"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Restrained Sarita",
+     "label": "Restrained Sarita",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "166E2AA6-49CE-4BFD-9DF7-E8C871428CD8"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Shot Carver",
+     "label": "Shot Carver",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "277FB1DC-FA37-422C-8190-9414D574B450"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Spoke Up for Sarah",
+     "label": "Spoke Up for Sarah",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "1EB2BD4C-30FE-43C3-B555-A842D3CE9D9D"
+      ],
+      [
+       "5FB6E8BC-EF5C-43C5-A79C-EE11272CBE78"
+      ],
+      [
+       "A936DD71-FE7B-4B80-B407-75D2DCFCD78C"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Watched Kenny Kill Carver",
+     "label": "Watched Kenny Kill Carver",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "2A8C6959-5A1A-4A3E-A0D8-2EB79374A7D0"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Bonnie Attacked",
+     "label": "Bonnie Attacked",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "68F1D8EF-68BC-4317-A1D5-F5C2933DE701"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Gave Rebecca Pills",
+     "label": "Gave Rebecca Pills",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "FEB75AE8-6DEC-4E04-B259-B69B7FAFE3CE"
+      ],
+      [
+       "CA8E09CA-85EB-40FA-8F2F-2AD07EA748FF"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Robbed Arvo",
+     "label": "Robbed Arvo",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "289453DC-A8D9-4DE1-8708-E9C5A5FBAF9D"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Saved Sarah",
+     "label": "Saved Sarah",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "566E3668-6CC1-49F3-9C26-FF8498E45700"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Saw Kenny's Eye",
+     "label": "Saw Kenny's Eye",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "D04C5BB6-B43D-4DC0-8418-15E43F8E6556"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Shot Rebecca",
+     "label": "Shot Rebecca",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "D1EB4BD3-DC4C-46B1-92C1-092FBEBF0237"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Took File",
+     "label": "Took File",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "0E69336A-FCCE-4579-9D1E-5F87258999E5"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wd3",
+   "title": "A New Frontier",
+   "episodes": [
+    {
+     "num": 301,
+     "title": "Ties That Bind - Part I"
+    },
+    {
+     "num": 302,
+     "title": "Ties That Bind - Part II"
+    },
+    {
+     "num": 303,
+     "title": "Above the Law"
+    },
+    {
+     "num": 304,
+     "title": "Thicker Than Water"
+    },
+    {
+     "num": 305,
+     "title": "From the Gallows"
+    }
+   ],
+   "kind": "events",
+   "choices": [
+    {
+     "key": "Episode 203 - Cut Off Sarita's Arm",
+     "label": "Cut Off Sarita's Arm",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "0DA16D1D-28C1-453C-86B4-8BE93597771D"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 203 - Watched Kenny",
+     "label": "Watched Kenny",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "2A8C6959-5A1A-4A3E-A0D8-2EB79374A7D0"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 204 - Held AJ",
+     "label": "Held AJ",
+     "episode": 204,
+     "origin": "wd2",
+     "alts": [
+      [
+       "F52D9401-F13D-402B-917C-FEB64BD6912A"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 205 - Ending Choice",
+     "label": "Ending Choice",
+     "episode": 205,
+     "origin": "wd2",
+     "options": {
+      "Alone": [
+       [
+        "A589CF98-8E76-4810-AEE0-7826FFE17E0A"
+       ]
+      ],
+      "Jane": [
+       [
+        "3925F399-BA46-4300-B892-50B27D81BE76"
+       ]
+      ],
+      "Kenny": [
+       [
+        "CDB22E82-B307-487B-9FD8-1F13BA8F503A"
+       ]
+      ],
+      "Wellington": [
+       [
+        "40D5909C-7356-4EBC-A7B4-CD465753848F"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 205 - Jane Held AJ",
+     "label": "Jane Held AJ",
+     "episode": 205,
+     "origin": "wd2",
+     "alts": [
+      [
+       "B209F90A-F043-48B7-9003-D99637F49966"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 205 - Killed Kenny",
+     "label": "Killed Kenny",
+     "episode": 205,
+     "origin": "wd2",
+     "alts": [
+      [
+       "885D6356-A86A-4356-9BF1-80ED05BEA378"
+      ],
+      [
+       "FC0D4E96-E47F-4716-96C4-48261F8A32F4"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 205 - Rejected Family",
+     "label": "Rejected Family",
+     "episode": 205,
+     "origin": "wd2",
+     "alts": [
+      [
+       "40056750-4DED-4D5D-81A6-8ED9A9EFEA4C"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 205 - Tried to Help Luke",
+     "label": "Tried to Help Luke",
+     "episode": 205,
+     "origin": "wd2",
+     "alts": [
+      [
+       "E93FAEF8-F1E6-4E9D-A4E9-8D5762B8350F"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 301 - Agreed to Stick Around",
+     "label": "Agreed to Stick Around",
+     "episode": 301,
+     "origin": "wd3",
+     "alts": [
+      [
+       "9355CA43-8A62-4DC9-A27F-9193A963126A"
+      ],
+      [
+       "8D9BD2BE-50E6-41D8-BA45-24B07490BDD4"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 301 - Chose Tripp",
+     "label": "Chose Tripp",
+     "episode": 301,
+     "origin": "wd3",
+     "alts": [
+      [
+       "A46E4AB1-7BF9-404B-8777-BA8A122D0DEE"
+      ],
+      [
+       "29C6DB17-7602-4DA4-B4CD-89BFC53BF7F2"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 301 - Kissed Kate",
+     "label": "Kissed Kate",
+     "episode": 301,
+     "origin": "wd3",
+     "alts": [
+      [
+       "C0BB1B1C-2058-4220-8503-755A63F74A14"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 301 - Shot Rufus",
+     "label": "Shot Rufus",
+     "episode": 301,
+     "origin": "wd3",
+     "alts": [
+      [
+       "B10DC3F1-BD13-48CA-8AEC-34259B0CEF58"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 301 - Stayed with Clementine",
+     "label": "Stayed with Clementine",
+     "episode": 301,
+     "origin": "wd3",
+     "alts": [
+      [
+       "6D8F1BCA-21F1-4957-882A-43CF3D3A05C8"
+      ],
+      [
+       "4249B6E8-9A64-4764-AE37-7470CAB02758"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 302 - Bound Jesus",
+     "label": "Bound Jesus",
+     "episode": 302,
+     "origin": "wd3",
+     "alts": [
+      [
+       "2A894720-CE24-4963-ACBF-55088AF76657"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 302 - Ending Choice",
+     "label": "Ending Choice",
+     "episode": 302,
+     "origin": "wd3",
+     "options": {
+      "Standoff": [
+       [
+        "289A414C-3077-456D-94A1-11089EC0A3BE"
+       ]
+      ],
+      "Surrender": [
+       [
+        "0A85E09D-C3B3-4BDA-92CE-8E813AC7574B"
+       ]
+      ],
+      "WeaponsDown": [
+       [
+        "91EAF224-3964-42A8-B9AD-98E2C02CF31E"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 302 - Held Kate's Hand",
+     "label": "Held Kate's Hand",
+     "episode": 302,
+     "origin": "wd3",
+     "alts": [
+      [
+       "B703A9C8-BBEA-4667-814F-61D45FD8F931"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 302 - Left with Ava",
+     "label": "Left with Ava",
+     "episode": 302,
+     "origin": "wd3",
+     "alts": [
+      [
+       "05876732-9B26-457B-9067-D3A5ABDA1D8A"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 302 - Shot Conrad",
+     "label": "Shot Conrad",
+     "episode": 302,
+     "origin": "wd3",
+     "alts": [
+      [
+       "91A59263-D0C8-4526-8C25-12DF27613C76"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 302 - Told Off David",
+     "label": "Told Off David",
+     "episode": 302,
+     "origin": "wd3",
+     "alts": [
+      [
+       "D3102495-8ED8-4CCA-B110-2880160FBF51"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 303 - Clementine Spit on David",
+     "label": "Clementine Spit on David",
+     "episode": 303,
+     "origin": "wd3",
+     "alts": [
+      [
+       "4A7506A3-A5D3-4345-A83D-3EBF02A4C183"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 303 - Conrad Dead",
+     "label": "Conrad Dead",
+     "episode": 303,
+     "origin": "wd3",
+     "alts": [
+      [
+       "91A59263-D0C8-4526-8C25-12DF27613C76"
+      ],
+      [
+       "BF4FA6D3-554E-4B29-8D3F-8F10B446BC60"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 303 - Gave AJ Shot",
+     "label": "Gave AJ Shot",
+     "episode": 303,
+     "origin": "wd3",
+     "alts": [
+      [
+       "95608DF0-1827-4D02-A46A-F150D9A329FD"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 303 - Respected Gabe's Choice",
+     "label": "Respected Gabe's Choice",
+     "episode": 303,
+     "origin": "wd3",
+     "alts": [
+      [
+       "3AD43133-EB83-42F9-A0C2-A7520C0EEC62"
+      ],
+      [
+       "BA19285D-8C7A-4D00-A5FE-0480D6F17075"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 303 - Went to Safe House",
+     "label": "Went to Safe House",
+     "episode": 303,
+     "origin": "wd3",
+     "alts": [
+      [
+       "E277B228-A84F-4AA6-9F47-9853BC54891B"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 303 - Who Killed Badger",
+     "label": "Who Killed Badger",
+     "episode": 303,
+     "origin": "wd3",
+     "options": {
+      "Conrad": [
+       [
+        "5E9B35EB-2195-4703-A554-DCE2CED6D0A8"
+       ]
+      ],
+      "Javier": [
+       [
+        "F54E9663-4C3E-4E21-86BE-115F0652C149"
+       ]
+      ],
+      "Tripp": [
+       [
+        "70FD72F9-936C-4229-AA8D-E7BE1F8F3476"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 303 - Who Killed Max",
+     "label": "Who Killed Max",
+     "episode": 303,
+     "origin": "wd3",
+     "options": {
+      "David": [
+       [
+        "FF2E26A0-B086-43B7-9360-324337848143"
+       ]
+      ],
+      "Javier": [
+       [
+        "5D3231F5-B279-42F8-9E5D-685D01663C0D"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 304 - Conrad Dead",
+     "label": "Conrad Dead",
+     "episode": 304,
+     "origin": "wd3",
+     "alts": [
+      [
+       "91A59263-D0C8-4526-8C25-12DF27613C76"
+      ],
+      [
+       "BF4FA6D3-554E-4B29-8D3F-8F10B446BC60"
+      ],
+      [
+       "06BCD5CF-5D3F-49D7-B275-A6B4D36EFFED"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 304 - Coupled with Kate",
+     "label": "Coupled with Kate",
+     "episode": 304,
+     "origin": "wd3",
+     "alts": [
+      [
+       "CA3E5C73-2B21-4DE2-89C5-FA7D3DBAEA6B"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 304 - Failed Tanker Dodge",
+     "label": "Failed Tanker Dodge",
+     "episode": 304,
+     "origin": "wd3",
+     "alts": [
+      [
+       "06BCD5CF-5D3F-49D7-B275-A6B4D36EFFED"
+      ],
+      [
+       "0F37F259-ED2B-43C7-AAFB-AC87CC392889"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 304 - Pissed Off David",
+     "label": "Pissed Off David",
+     "episode": 304,
+     "origin": "wd3",
+     "alts": [
+      [
+       "90661447-DBAD-4384-B7DF-BA8F8700B278"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 304 - Shot Joan",
+     "label": "Shot Joan",
+     "episode": 304,
+     "origin": "wd3",
+     "alts": [
+      [
+       "AE624CE5-44D6-49F9-8303-C55F85CF3FE5"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 304 - Silent with Kate",
+     "label": "Silent with Kate",
+     "episode": 304,
+     "origin": "wd3",
+     "alts": [
+      [
+       "E30086E1-37D4-46F3-A6D9-3D229B3C78F4"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 304 - Tripp Dead",
+     "label": "Tripp Dead",
+     "episode": 304,
+     "origin": "wd3",
+     "alts": [
+      [
+       "7332CE5F-039C-40AC-BDAA-1581E81A38A1"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 304 - Who Killed Lingard",
+     "label": "Who Killed Lingard",
+     "episode": 304,
+     "origin": "wd3",
+     "options": {
+      "Clementine": [
+       [
+        "08304CDA-6BBF-4097-A9FC-972BF4278EBA"
+       ]
+      ],
+      "Javier": [
+       [
+        "8F5A2FF5-5D61-40C7-B24E-6B3B72323682"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "wd4",
+   "title": "The Final Season",
+   "episodes": [
+    {
+     "num": 401,
+     "title": "Done Running"
+    },
+    {
+     "num": 402,
+     "title": "Suffer the Children"
+    },
+    {
+     "num": 403,
+     "title": "Broken Toys"
+    },
+    {
+     "num": 404,
+     "title": "Take Us Back"
+    }
+   ],
+   "kind": "events",
+   "choices": [
+    {
+     "key": "Episode 101 - Saved Doug",
+     "label": "Saved Doug",
+     "episode": 101,
+     "origin": "wd1",
+     "alts": [
+      [
+       "D4F56B51-81A8-4258-BD0E-678BF0B9E2F0"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 103 - Left Lilly",
+     "label": "Left Lilly",
+     "episode": 103,
+     "origin": "wd1",
+     "alts": [
+      [
+       "F004B610-9177-4D0E-8A1E-CDCF8AA4F68E"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 105 - Killed Lee",
+     "label": "Killed Lee",
+     "episode": 105,
+     "origin": "wd1",
+     "alts": [
+      [
+       "6A4BA224-54DA-4A68-8A7F-D63CBDA5E777"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 105 - Lee Advice",
+     "label": "Lee Advice",
+     "episode": 105,
+     "origin": "wd1",
+     "options": {
+      "Cities": [
+       [
+        "3E061B9D-E638-4792-BE68-A6BF9C97C9CE"
+       ]
+      ],
+      "Hair": [
+       [
+        "B4FF1177-51BE-4BA7-908B-2EF52DA4B273"
+       ]
+      ],
+      "Moving": [
+       [
+        "EED59B2F-F429-4852-B481-28A0A3C97851"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 203 - Watched Kenny Kill Carver",
+     "label": "Watched Kenny Kill Carver",
+     "episode": 203,
+     "origin": "wd2",
+     "alts": [
+      [
+       "2A8C6959-5A1A-4A3E-A0D8-2EB79374A7D0"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 205 - Ending Choice",
+     "label": "Ending Choice",
+     "episode": 205,
+     "origin": "wd2",
+     "options": {
+      "Alone": [
+       [
+        "A589CF98-8E76-4810-AEE0-7826FFE17E0A"
+       ]
+      ],
+      "Jane": [
+       [
+        "3925F399-BA46-4300-B892-50B27D81BE76"
+       ]
+      ],
+      "Kenny": [
+       [
+        "CDB22E82-B307-487B-9FD8-1F13BA8F503A"
+       ]
+      ],
+      "Wellington": [
+       [
+        "40D5909C-7356-4EBC-A7B4-CD465753848F"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 205 - Killed Kenny",
+     "label": "Killed Kenny",
+     "episode": 205,
+     "origin": "wd2",
+     "alts": [
+      [
+       "885D6356-A86A-4356-9BF1-80ED05BEA378"
+      ],
+      [
+       "FC0D4E96-E47F-4716-96C4-48261F8A32F4"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - AJ Lesson Choice",
+     "label": "AJ Lesson Choice",
+     "episode": 401,
+     "origin": "wd4",
+     "options": {
+      "Exit": [
+       [
+        "3B68096B-EE3C-48A8-AFA7-73DE722074AC"
+       ]
+      ],
+      "Hide": [
+       [
+        "D9878140-259A-4325-8E26-4B275A3B277E"
+       ]
+      ],
+      "Silent": [
+       [
+        "B225FC64-8F8B-45E7-A55D-08946752ADD8"
+       ]
+      ],
+      "Windows": [
+       [
+        "98D5C8BF-51B8-40F3-964B-7E56042E6755"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 401 - Appealed to Louis",
+     "label": "Appealed to Louis",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "EF3B17D7-62D4-47D0-AD09-25788B84D18E"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - Attacked Abel",
+     "label": "Attacked Abel",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "D4DFE2E9-4A8B-4DA7-B05A-D1C3495D639F"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - Firefighter Choice",
+     "label": "Firefighter Choice",
+     "episode": 401,
+     "origin": "wd4",
+     "options": {
+      "Died": [
+       [
+        "CB5A2D2F-C99C-4F41-925C-F2BC0A2D7B5B"
+       ]
+      ],
+      "Know": [
+       [
+        "47D3FEB3-7023-4B0E-A141-AF495A8151FF"
+       ]
+      ],
+      "Meet": [
+       [
+        "1DB0AAB8-E162-4FB2-BE66-89E704137AD9"
+       ]
+      ],
+      "Silent": [
+       [
+        "EF141574-2B56-4387-999E-5B041F69475D"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 401 - Gun Choice",
+     "label": "Gun Choice",
+     "episode": 401,
+     "origin": "wd4",
+     "options": {
+      "bullet": [
+       [
+        "391FFFA0-7E3A-432A-BA6D-E808A6D271CD"
+       ]
+      ],
+      "head": [
+       [
+        "3B3877C3-D031-43E2-A614-E5EA6942B524"
+       ]
+      ],
+      "hesitate": [
+       [
+        "8B7E5795-E10A-4E3F-96B1-EEA342D5FD63"
+       ]
+      ],
+      "silent": [
+       [
+        "8EDBD302-1C67-49F1-A0B6-FA4286BB584D"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 401 - Heart Choice",
+     "label": "Heart Choice",
+     "episode": 401,
+     "origin": "wd4",
+     "options": {
+      "Art": [
+       [
+        "135FB96E-BA2A-4D8F-9A97-197A07051C5D"
+       ]
+      ],
+      "Friends": [
+       [
+        "4989CF9F-4020-41D4-A04F-A856BDDBD8F1"
+       ]
+      ],
+      "Girlfriends": [
+       [
+        "4C8BF3A5-7EA7-4100-9287-C8A8ED065FFA"
+       ]
+      ],
+      "Silent": [
+       [
+        "DA7A0C96-67E2-42F6-9DB3-6A0D600F7593"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 401 - Killed Zombie Couple",
+     "label": "Killed Zombie Couple",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "170B10E1-289B-48FC-8B2E-9D775CFEBF2F"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - Learned Rosie Trick",
+     "label": "Learned Rosie Trick",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "5B2C0EC3-3679-43DC-880B-1D6F1336E03F"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - Let AJ Cuss",
+     "label": "Let AJ Cuss",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "A557A13C-4656-4F67-BEC4-4EEDDE88D007"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - Marlon Choice Non-Fight",
+     "label": "Marlon Choice Non-Fight",
+     "episode": 401,
+     "origin": "wd4",
+     "options": {
+      "leave": [
+       [
+        "05673B3A-0994-46BB-84DF-DD28F2B7CC56"
+       ]
+      ],
+      "prisoner": [
+       [
+        "0139C38F-8210-417E-B38C-97254ACBDD83"
+       ]
+      ],
+      "silent": [
+       [
+        "50F124AB-0714-44CC-A8FB-5E9CBF57AECE"
+       ]
+      ],
+      "stay": [
+       [
+        "76EAC7B8-88B3-403E-8D89-DAD1CA4756B6"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 401 - Marlon Choice Post-Fight",
+     "label": "Marlon Choice Post-Fight",
+     "episode": 401,
+     "origin": "wd4",
+     "options": {
+      "basement": [
+       [
+        "2285A89C-F021-423F-97B5-CEDF31031FC3"
+       ]
+      ],
+      "fix": [
+       [
+        "6A292502-BD81-48BE-A99C-C97244CD4D1B"
+       ]
+      ],
+      "leave": [
+       [
+        "D4BA77DB-45D0-4606-A1D9-2C28CD2720B3"
+       ]
+      ],
+      "silent": [
+       [
+        "73E409FD-69E0-4664-9D76-2208EAD8C621"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 401 - Marlon Confrontation",
+     "label": "Marlon Confrontation",
+     "episode": 401,
+     "origin": "wd4",
+     "options": {
+      "fix": [
+       [
+        "47C99C00-EED1-4DE3-B66E-E8D5549C0A3B"
+       ]
+      ],
+      "pathetic": [
+       [
+        "54E927A4-51FE-4DB8-BADF-630F7FE846C4"
+       ]
+      ],
+      "silent": [
+       [
+        "CE9E8FFD-6F93-47A3-818C-888852BF65F5"
+       ]
+      ],
+      "tackle": [
+       [
+        "FB353606-9C48-4B0E-96F2-CEC6282393E7"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 401 - Said There's Just Darkness",
+     "label": "Said There's Just Darkness",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "3FBA2615-784C-4215-BF64-57E092EC50B1"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - Said You're a Ninja",
+     "label": "Said You're a Ninja",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "15964994-9BB8-4632-9DD4-28F5321ECF2D"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 401 - Used Tire Swing",
+     "label": "Used Tire Swing",
+     "episode": 401,
+     "origin": "wd4",
+     "alts": [
+      [
+       "E4E0D9DB-C836-4CE8-8C74-C5897A5D63D1"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - AJ Cuss Rating",
+     "label": "AJ Cuss Rating",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "PG": [
+       [
+        "45F2F244-4E3B-4BD0-8089-590D7D72C8B0"
+       ]
+      ],
+      "R": [
+       [
+        "A557A13C-4656-4F67-BEC4-4EEDDE88D007"
+       ],
+       [
+        "AB0D3753-C4B2-4338-A164-F5B7A2746EAD"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - AJ Murder Choice",
+     "label": "AJ Murder Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Justified": [
+       [
+        "F879DA68-B5F3-4DF9-8A93-A26E6EE987C5"
+       ],
+       [
+        "C78D3912-EEC8-4EDC-989F-25A9AA416BC6"
+       ]
+      ],
+      "Murder": [
+       [
+        "73C0146E-CB0F-4FDA-857A-280B9D43B4B9"
+       ],
+       [
+        "B99C5BC2-55AF-4473-BF43-3200AE438A97"
+       ]
+      ],
+      "Silent": [
+       [
+        "B8BDC1A1-6BDC-46C1-BAF8-4BC7970FD127"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - AJ Shirt Choice",
+     "label": "AJ Shirt Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Disco": [
+       [
+        "63FA18CA-B3FD-4B52-B589-E3ADC5D3F4AD"
+       ]
+      ],
+      "Jersey": [
+       [
+        "12B82CA7-452B-4244-B1ED-3FF21273E232"
+       ]
+      ],
+      "Science": [
+       [
+        "616137C9-5D31-438E-8F32-66CC9DC2E69B"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - Carved Heart",
+     "label": "Carved Heart",
+     "episode": 402,
+     "origin": "wd4",
+     "alts": [
+      [
+       "71F87571-AB62-48F9-9723-1AE4C5F9E7C8"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - Comforted Rosie",
+     "label": "Comforted Rosie",
+     "episode": 402,
+     "origin": "wd4",
+     "alts": [
+      [
+       "EADF4D21-8AA3-4B5E-B43E-D54E91A6A4CE"
+      ],
+      [
+       "77D98F1E-B5F4-4FF4-812B-84D2D3828C10"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - Fear Choice",
+     "label": "Fear Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Breathe": [
+       [
+        "DBACAAF0-F378-4BDC-9088-99931FF26110"
+       ]
+      ],
+      "FuckOff": [
+       [
+        "8FEE0332-CF05-4E7C-8FF9-DDD4F85E6BD4"
+       ],
+       [
+        "0C7ADE52-2DA1-4E0E-A9F0-4753ED9B1ED3"
+       ]
+      ],
+      "Push": [
+       [
+        "D3D1AF03-40BC-48F9-80B3-BB23A8C03AD9"
+       ]
+      ],
+      "Silent": [
+       [
+        "28D9939B-DAA4-4123-B9E0-3A4B99565A96"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - James Choice",
+     "label": "James Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Flip": [
+       [
+        "6AE77C60-31E6-45EE-A8B3-64F725F2B51E"
+       ]
+      ],
+      "Marry": [
+       [
+        "E1E2019C-3FBE-487B-B1F1-7C4EE2D56181"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - Lee Choice",
+     "label": "Lee Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Conditional": [
+       [
+        "9167513F-A1D8-4A6B-AD32-865D597813FF"
+       ],
+       [
+        "01230EBD-CD02-437B-8976-DEF948CD439B"
+       ]
+      ],
+      "Dare": [
+       [
+        "64B6C5F0-7317-4852-B061-ED647571B3E0"
+       ]
+      ],
+      "Silent": [
+       [
+        "B69C5509-D61B-45DF-B170-99A5B7418E17"
+       ]
+      ],
+      "Wrong": [
+       [
+        "2FD642EC-CDB3-49F7-9FDD-A40AEB07318F"
+       ],
+       [
+        "A1394067-0ADF-4FAE-8028-34AC65B48555"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - Let AJ Call Dibs",
+     "label": "Let AJ Call Dibs",
+     "episode": 402,
+     "origin": "wd4",
+     "alts": [
+      [
+       "119345C7-1D7D-4125-B492-52F3F61739BC"
+      ],
+      [
+       "5CEE3E11-867F-4429-BDAD-04754CD4BC77"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - Lilly Choice",
+     "label": "Lilly Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Family": [
+       [
+        "B6947D59-9CA5-4DA3-B1CE-108713F2DB23"
+       ]
+      ],
+      "Hell": [
+       [
+        "ACE4B745-3D3E-4BF7-827F-1FCDB6617910"
+       ]
+      ],
+      "Shoot": [
+       [
+        "91F81B5B-10B1-4AC7-9C55-8EAAF1E3A663"
+       ]
+      ],
+      "Silent": [
+       [
+        "CF7D9445-472F-4DE1-99A5-F8AF55716E49"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - Lilly Shot Louis",
+     "label": "Lilly Shot Louis",
+     "episode": 402,
+     "origin": "wd4",
+     "alts": [
+      [
+       "F28A8FAC-A4EF-4E4C-B510-D947FAEF804E"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - Louis Choice",
+     "label": "Louis Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Friends": [
+       [
+        "4569F413-ECA1-4C73-904C-DAE3A6E2E006"
+       ]
+      ],
+      "Romance": [
+       [
+        "F039A4D2-B082-448F-9D9A-4BF3941CEDCF"
+       ]
+      ],
+      "Silent": [
+       [
+        "C593A540-2C58-4D9E-BED0-809A5C95CDBA"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - Said We Were Family",
+     "label": "Said We Were Family",
+     "episode": 402,
+     "origin": "wd4",
+     "alts": [
+      [
+       "B6947D59-9CA5-4DA3-B1CE-108713F2DB23"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - Said You'd Kill Next Raider",
+     "label": "Said You'd Kill Next Raider",
+     "episode": 402,
+     "origin": "wd4",
+     "alts": [
+      [
+       "64EE8F42-CDA8-4DD1-BBAC-89F50D3B4E86"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - Saved Violet",
+     "label": "Saved Violet",
+     "episode": 402,
+     "origin": "wd4",
+     "alts": [
+      [
+       "E20E5B4D-6404-46C1-979C-7CD96F720105"
+      ],
+      [
+       "126EB207-831C-4BFF-9D85-FB9D66493BB5"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 402 - Violet Choice",
+     "label": "Violet Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Friends": [
+       [
+        "27E2FBE9-FCE2-4763-8D10-F246F4FF0176"
+       ]
+      ],
+      "Romance": [
+       [
+        "13DBAFA7-1A3C-4BAC-9076-CF6353BADC78"
+       ]
+      ],
+      "Silent": [
+       [
+        "158CAE7B-A053-4EAB-9E68-00610857ED2E"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 402 - Violet Romance Choice",
+     "label": "Violet Romance Choice",
+     "episode": 402,
+     "origin": "wd4",
+     "options": {
+      "Girlfriend": [
+       [
+        "24E57737-A62C-410C-AE10-FAE08BCBCE69"
+       ]
+      ],
+      "Kiss": [
+       [
+        "5CBEF5EC-1608-456F-8A5F-C0B987AC19CF"
+       ]
+      ],
+      "Silent": [
+       [
+        "4DB42215-4903-4C54-BEE2-A25166B35DF5"
+       ]
+      ],
+      "Slow": [
+       [
+        "94A42717-9D17-45FD-A1A0-7DBD19988B26"
+       ]
+      ],
+      "Unsure": [
+       [
+        "92A7A682-978C-4D3F-B007-B7F6EEF62BED"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 403 - Bitten Choice",
+     "label": "Bitten Choice",
+     "episode": 403,
+     "origin": "wd4",
+     "options": {
+      "Run": [
+       [
+        "E695067F-E8E3-4D23-A656-21A2670EC66C"
+       ]
+      ],
+      "Shoot": [
+       [
+        "1A53D009-3B0A-4F02-B5FB-6EFB31C4C4BC"
+       ]
+      ],
+      "Silent": [
+       [
+        "90B4AFF8-C6C8-4C5F-8863-F6F92E90089F"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 403 - Burned Abel",
+     "label": "Burned Abel",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "ED3506EB-36EE-4537-845B-BC16B1F51A01"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Called James Crazy",
+     "label": "Called James Crazy",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "D153D484-C9DE-4E1F-BC57-7E4A14F4DB10"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Killed Abel",
+     "label": "Killed Abel",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "2C8655D6-9513-4B3E-9665-BE5FDADA60AD"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Killed Armando",
+     "label": "Killed Armando",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "6B124CA1-BBCE-45C6-A950-7CA725AD3E44"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Killed Lilly",
+     "label": "Killed Lilly",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "44306977-619A-4B50-BCDB-52346B0E18B5"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Killed Michael",
+     "label": "Killed Michael",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "37C0BAA1-DB63-4B97-9843-2ABBD0C59340"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Let AJ Attack Dorian",
+     "label": "Let AJ Attack Dorian",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "AB059164-77F9-4FB4-8996-0BA4F96DC361"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Lilly Choice",
+     "label": "Lilly Choice",
+     "episode": 403,
+     "origin": "wd4",
+     "options": {
+      "Shoot": [
+       [
+        "44306977-619A-4B50-BCDB-52346B0E18B5"
+       ]
+      ],
+      "Silent": [
+       [
+        "9138B3C1-B46B-448B-B6F9-A3617EF0713E"
+       ]
+      ],
+      "Stand": [
+       [
+        "DF3CE08B-E276-43AE-AD9C-2820C362040E"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 403 - Pacifism Choice",
+     "label": "Pacifism Choice",
+     "episode": 403,
+     "origin": "wd4",
+     "options": {
+      "Killer": [
+       [
+        "F29D36DD-5EE9-425C-9432-262326301B15"
+       ]
+      ],
+      "Raise": [
+       [
+        "40DD3FC7-3AA3-43A9-8727-D2F776D0AE76"
+       ]
+      ],
+      "Safe": [
+       [
+        "D85084D7-052C-4644-AE96-733A793158AB"
+       ]
+      ],
+      "Silent": [
+       [
+        "53D3771A-09CA-4C1F-A770-E993060EAA70"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 403 - Slammed Abel 1",
+     "label": "Slammed Abel 1",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "E79336B9-88A2-4F6B-93E3-39FE57332F44"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Slammed Abel 2",
+     "label": "Slammed Abel 2",
+     "episode": 403,
+     "origin": "wd4",
+     "alts": [
+      [
+       "C856E91C-70BA-43C3-BD45-78390E9D853D"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 403 - Trauma Choice",
+     "label": "Trauma Choice",
+     "episode": 403,
+     "origin": "wd4",
+     "options": {
+      "Help": [
+       [
+        "F7350C04-87A8-4288-A2D9-CA2329543BD8"
+       ]
+      ],
+      "Never": [
+       [
+        "487F1676-3389-4BBB-A567-C73C3F714910"
+       ]
+      ],
+      "Silent": [
+       [
+        "2DAF9C8B-24B1-40BA-8F95-E6F818CFAA8B"
+       ]
+      ],
+      "Sock": [
+       [
+        "AF1B29C6-D2E6-423E-A86A-E53EED297748"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "wdm",
+   "title": "Michonne",
+   "episodes": [
+    {
+     "num": 101,
+     "title": "In Too Deep"
+    },
+    {
+     "num": 102,
+     "title": "Give No Shelter"
+    },
+    {
+     "num": 103,
+     "title": "What We Deserve"
+    }
+   ],
+   "kind": "events",
+   "choices": [
+    {
+     "key": "Episode 101 - Entered Ferry Through Window?",
+     "label": "Entered Ferry Through Window?",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "E6384271-CCAC-4A67-AA32-04D89E236A99"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Fought Randall",
+     "label": "Fought Randall",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "16CB7424-EB64-4389-A508-916A54EC6A4F"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Greg Punch Count",
+     "label": "Greg Punch Count",
+     "episode": 101,
+     "origin": "wdm",
+     "options": {
+      "one": [
+       [
+        "514A197E-92FA-4266-858F-198376A52341"
+       ]
+      ],
+      "two": [
+       [
+        "C9DDB72B-2F35-4D49-9B40-52F169579299"
+       ]
+      ],
+      "zero": [
+       [
+        "8AA59B5E-5C0F-4534-BC19-2749EC9B2158"
+       ],
+       [
+        "26CC3FC0-ECEC-4091-B64F-CC897284A564"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 101 - Greg Zombified",
+     "label": "Greg Zombified",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": []
+    },
+    {
+     "key": "Episode 101 - Killed Greg With Weapon",
+     "label": "Killed Greg With Weapon",
+     "episode": 101,
+     "origin": "wdm",
+     "options": {
+      "pipe": [
+       [
+        "447351B0-5E20-4994-A9D4-3EA737FEC085"
+       ]
+      ],
+      "screwdriver": [
+       [
+        "88B69BE0-E5C9-4D04-B6CC-0B6F1C733304"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 101 - Michonne Hit",
+     "label": "Michonne Hit",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "244E4C73-B0EE-4F42-9F16-51872BCD8528"
+      ],
+      [
+       "4B814FFA-602C-479B-9B73-0D157E8330FF"
+      ],
+      [
+       "90A4EFBD-338B-4D69-9A26-40A5E57A492A"
+      ],
+      [
+       "8C35BC37-A3A7-4F79-BCA5-9867A1F33B40"
+      ],
+      [
+       "972AB7DE-1BC3-4527-8161-50221E6A9A66"
+      ],
+      [
+       "4BE5C657-08BC-4392-94A0-D946230419E7"
+      ],
+      [
+       "418A2CFE-F6E7-47FD-81C6-D7D5D77FBCBB"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Michonne Knocked Over",
+     "label": "Michonne Knocked Over",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "39DCF8A4-410F-4B42-9F41-8C1ACCD216D8"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Norma Answer",
+     "label": "Norma Answer",
+     "episode": 101,
+     "origin": "wdm",
+     "options": {
+      "area": [
+       [
+        "993A794B-4783-4C17-AB66-05FFD7D2E9C6"
+       ]
+      ],
+      "boat": [
+       [
+        "88CE09ED-B3D4-4D4A-8D15-561B73391D2C"
+       ]
+      ],
+      "radio": [
+       [
+        "346DAD1F-AA18-43AD-AFCE-945D47A6AF56"
+       ]
+      ],
+      "silence2": [
+       [
+        "206A2D08-C3A4-425D-B3E5-345E63600195"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 101 - Pete missing earring",
+     "label": "Pete missing earring",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "BEFB4E4E-0783-4170-8F34-DCEB4922A06B"
+      ],
+      [
+       "039A5920-C19F-4959-96D6-09066CDE9F6C"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Prologue Decapitated Zombie?",
+     "label": "Prologue Decapitated Zombie?",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "5A160896-96B7-49D8-97D5-DB5A9384D412"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Prologue burned Zombie?",
+     "label": "Prologue burned Zombie?",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "B4049128-4F1B-4070-9361-C939FEADD979"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Pulled trigger?",
+     "label": "Pulled trigger?",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "BFAF9499-8B31-4C25-AC17-876161F6B3AD"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Punched Zach",
+     "label": "Punched Zach",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "05E7D608-A650-457E-B3DF-A469D2BF8E7C"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Radio Success",
+     "label": "Radio Success",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "076B4829-6427-40EA-9FC5-C910E28195DB"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Rowboat Choice",
+     "label": "Rowboat Choice",
+     "episode": 101,
+     "origin": "wdm",
+     "options": {
+      "getrid": [
+       [
+        "9E587727-0C3E-4128-AB66-9725A5017569"
+       ]
+      ],
+      "likeyouguys": [
+       [
+        "433DC917-162B-47B0-8024-93731717DDFE"
+       ]
+      ],
+      "stickaround": [
+       [
+        "C91C1336-9A29-4513-90B7-44C0A200FC85"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 101 - Told Jonas about Zac",
+     "label": "Told Jonas about Zac",
+     "episode": 101,
+     "origin": "wdm",
+     "options": {
+      "dead": [
+       [
+        "24EA7C5A-60AA-481D-AD47-BA725AFE5FD9"
+       ]
+      ],
+      "downstairs": [
+       [
+        "8ACF52CF-CABB-4D62-BA90-4BA3F995A7BC"
+       ]
+      ],
+      "looking": [
+       [
+        "897155B3-4AD3-4D20-ADE7-82D80CE90948"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 101 - Tried to Disarm Sam",
+     "label": "Tried to Disarm Sam",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "3AB7341A-F929-4266-A349-477FFBDF51A2"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 101 - Weapon",
+     "label": "Weapon",
+     "episode": 101,
+     "origin": "wdm",
+     "options": {
+      "pipe": [
+       [
+        "447351B0-5E20-4994-A9D4-3EA737FEC085"
+       ]
+      ],
+      "screwdriver": [
+       [
+        "88B69BE0-E5C9-4D04-B6CC-0B6F1C733304"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 101 - Which toy?",
+     "label": "Which toy?",
+     "episode": 101,
+     "origin": "wdm",
+     "options": {
+      "dinosaur": [
+       [
+        "180E57AA-3216-454B-8B2C-70408E061351"
+       ]
+      ],
+      "robot": [
+       [
+        "27BD3B7E-89AA-461C-A77F-7CD642E41DE3"
+       ]
+      ],
+      "teddybear": [
+       [
+        "2BF76055-643F-4F5E-B895-A0989419D6C3"
+       ]
+      ]
+     }
+    },
+    {
+     "key": "Episode 101 - Zach is Dead",
+     "label": "Zach is Dead",
+     "episode": 101,
+     "origin": "wdm",
+     "alts": [
+      [
+       "08617209-9307-4B1B-A5FB-4CBD2632EF0E"
+      ],
+      [
+       "007AF1BB-9B39-4D94-BCC6-F86712C13DF6"
+      ],
+      [
+       "DE8F83A3-AC44-4CA5-95FE-D952585FD4DB"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Answered Phone",
+     "label": "Answered Phone",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "507F2CEF-BF23-4767-A130-F00C6E82F0AB"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Hit Randall With Wrench Once But Didn't Kill Him?",
+     "label": "Hit Randall With Wrench Once But Didn't Kill Him?",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "E45D8393-99A3-48C4-A6C5-035DBA9D6FF6"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Hit Randall With Wrench Twice?",
+     "label": "Hit Randall With Wrench Twice?",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "7A6B2C04-CB45-4F80-B36D-EF8EC8202041"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - If you said 'I hope you have a good doctor' or 'I hurt him'",
+     "label": "If you said 'I hope you have a good doctor' or 'I hurt him'",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "0EADA99E-218B-4624-9A7D-7AD5E15DF7B5"
+      ],
+      [
+       "D6B5476F-6F0E-410E-911D-A36D700C6CB6"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Ignored Walkie Talkie?",
+     "label": "Ignored Walkie Talkie?",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "47DE1BBC-D4FA-4699-8C9D-654A19FA1245"
+      ],
+      [
+       "E5DF1A51-7575-472D-B742-4327125B5093"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Randall is Dead",
+     "label": "Randall is Dead",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "0DA4CC9C-0414-4F8F-9F9D-7403978C7F3D"
+      ],
+      [
+       "7A6B2C04-CB45-4F80-B36D-EF8EC8202041"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Said 'He's fine'",
+     "label": "Said 'He's fine'",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "68936B27-E347-4CEA-9AF7-C1780A693F67"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Tightened Vice On Randall Hands Once",
+     "label": "Tightened Vice On Randall Hands Once",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "BDB6C92E-E7A8-4FE4-8B5C-54E06ADD908E"
+      ],
+      [
+       "51CBC37F-133E-4C51-8E6E-EBF35A01F0F3"
+      ],
+      [
+       "69061ED6-480C-4499-B3E5-D370083AE24F"
+      ],
+      [
+       "C4313385-AF93-4FA1-947D-C293104866D2"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Tightened Vice On Randall Hands Twice",
+     "label": "Tightened Vice On Randall Hands Twice",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "99282FFC-213E-4AC6-9BBC-E58585949A4D"
+      ],
+      [
+       "300A5619-2636-4ED4-A93F-3EF61148E254"
+      ],
+      [
+       "0B21E4A8-394C-4849-B6D1-0F3D1671E226"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Told Sam About Seeing Michonne Kids",
+     "label": "Told Sam About Seeing Michonne Kids",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "1C51EE6F-373F-4D62-882A-22E97E177F14"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - Took Pete",
+     "label": "Took Pete",
+     "episode": 102,
+     "origin": "wdm",
+     "alts": [
+      [
+       "A334D000-DDC5-431C-BE81-E5C9197C61C8"
+      ]
+     ]
+    },
+    {
+     "key": "Episode 102 - What Did You Say To Norma About Hurting Randall",
+     "label": "What Did You Say To Norma About Hurting Randall",
+     "episode": 102,
+     "origin": "wdm",
+     "options": {
+      "deserved": [
+       [
+        "27A8856D-268A-4050-A651-A447793A9933"
+       ]
+      ],
+      "fine": [
+       [
+        "C6DC9042-2F37-40BE-A765-2E70379A540C"
+       ]
+      ],
+      "silence": [
+       [
+        "F0879B01-50B3-480F-A341-B6D9B84CEC6C"
+       ]
+      ],
+      "suredid": [
+       [
+        "D6B5476F-6F0E-410E-911D-A36D700C6CB6"
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "episodeTitles": {
+  "101": "A New Day",
+  "102": "Starved for Help",
+  "103": "Long Road Ahead",
+  "104": "Around Every Corner",
+  "105": "No Time Left",
+  "106": "400 Days",
+  "201": "All That Remains",
+  "202": "A House Divided",
+  "203": "In Harm's Way",
+  "204": "Amid the Ruins",
+  "205": "No Going Back",
+  "301": "Ties That Bind - Part I",
+  "302": "Ties That Bind - Part II",
+  "303": "Above the Law",
+  "304": "Thicker Than Water",
+  "305": "From the Gallows",
+  "401": "Done Running",
+  "402": "Suffer the Children",
+  "403": "Broken Toys",
+  "404": "Take Us Back"
+ }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "twd-save-studio",
+  "private": true,
+  "type": "module",
+  "description": "Save editor for The Walking Dead: The Telltale Definitive Series",
+  "scripts": { "test": "node test/roundtrip.mjs \"%USERPROFILE%/Documents/Telltale Games/The Walking Dead Definitive\" && node test/model.mjs \"%USERPROFILE%/Documents/Telltale Games/The Walking Dead Definitive\"" }
+}

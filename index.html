@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TWD Save Studio - choice editor for The Walking Dead: The Telltale Definitive Series</title>
+<meta name="description" content="Edit and create save files for The Walking Dead: The Telltale Definitive Series. Pick what happened in every episode and keep playing as if you made those choices.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161412'/%3E%3Cpath d='M9 22V10h5a4 4 0 010 8h-5m9 4l-4-4m6-8h3v12' stroke='%23d9643a' stroke-width='2.4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>TWD Save Studio</a>
+  <nav>
+    <a href="#editor">Editor</a>
+    <a href="#how">How it works</a>
+    <a href="#faq">FAQ</a>
+    <a id="repoLink" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Unofficial save editor · Telltale Definitive Series</p>
+      <h1>Pick your story.<br>Keep your save.</h1>
+      <p class="lede">Open your save folder, choose what happened in each episode, and keep playing. The game reads your edited choices the same way it reads choices you made while playing.</p>
+      <div class="cta">
+        <button class="btn primary" id="openFolder">Open save folder</button>
+        <button class="btn" id="openFiles">Pick files instead</button>
+        <button class="btn ghost" id="newSlotHero">Create a new save</button>
+      </div>
+      <p class="hint">Saves are in <code>Documents\Telltale Games\The Walking Dead Definitive</code>. Everything runs in your browser, so your files never get uploaded.</p>
+      <input type="file" id="fileInput" multiple hidden>
+      <input type="file" id="dirInput" webkitdirectory multiple hidden>
+    </div>
+    <ol class="hero-steps">
+      <li><b>Close the game</b> and open the save folder here.</li>
+      <li><b>Pick a slot</b> and set each choice and finished episode.</li>
+      <li><b>Save</b>. Your original files are backed up first.</li>
+      <li><b>Start the next episode</b> in-game to see the result.</li>
+    </ol>
+  </section>
+
+  <section id="editor" class="editor">
+    <aside class="slots">
+      <div class="slots-head">
+        <h2>Save slots</h2>
+        <button class="btn small" id="newSlot" title="Create a new save slot">+ New</button>
+      </div>
+      <div id="slotList" class="slot-list">
+        <p class="empty">No saves loaded yet.<br>Use <b>Open save folder</b> above.</p>
+      </div>
+      <p class="folder-status" id="folderStatus"></p>
+    </aside>
+
+    <div class="panel" id="panel">
+      <div class="placeholder">
+        <h2>Nothing open</h2>
+        <p>Open your save folder to see every slot, the episodes you finished, and the choices the game remembers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="info">
+    <h2>How it works</h2>
+    <div class="cards">
+      <article>
+        <h3>Season 1 and 400 Days</h3>
+        <p>Season 1 saves its major decisions as plain text inside <code>wd1_saveslotN.bundle</code>, for example <i>Kill Duck Choice = lee</i>. Season 2 keeps its own copy of these when you import, and the editor updates both copies.</p>
+      </article>
+      <article>
+        <h3>Season 2 to the Final Season, and Michonne</h3>
+        <p>Later seasons write an event to <code>_wdN_saveslotN_id.estore</code> each time a dialog node plays. When the next episode starts, the game checks that log for specific nodes. The editor adds or removes exactly those nodes.</p>
+      </article>
+      <article>
+        <h3>Where the list of choices comes from</h3>
+        <p>The choice list is built from the game's own <code>persistent.prop</code> tables. These are the same tables the game uses to decide which earlier choices matter in each episode. Only choices that a later episode actually checks are listed.</p>
+      </article>
+    </div>
+    <div class="callout">
+      <b>When do changes apply?</b> A choice takes effect when the game next loads it, which is usually at the start of the following episode. A mid-episode autosave keeps its own copy of the game state. Use <i>Start next episode fresh</i> on a slot so the game doesn't resume from an old autosave.
+    </div>
+  </section>
+
+  <section id="faq" class="info">
+    <h2>FAQ</h2>
+    <details><summary>Is this safe for my saves?</summary><p>Before overwriting anything, the editor copies the original files into a <code>TWD Save Studio backups</code> folder next to your saves. Every file it writes is read back and checked before it's saved. Keep your own copy of the folder too, just in case.</p></details>
+    <details><summary>Steam Cloud put my old save back</summary><p>Steam Cloud syncs this folder. Close the game before editing. If Steam reports a sync conflict when you launch, keep the <b>local</b> files. You can also turn off Steam Cloud for the game while you experiment.</p></details>
+    <details><summary>Which browsers work?</summary><p>Chrome, Edge, Opera and other Chromium browsers can open and save the folder directly. In Firefox and Safari, pick the files instead and download a .zip of the edited files, then copy them into the save folder yourself.</p></details>
+    <details><summary>Can I make a brand-new save?</summary><p>Yes. Use <b>+ New</b> to make a slot for any season, mark episodes as finished, and set its choices. Season 1 slots are the best tested. For later seasons, the most reliable route is to start the season in-game (so it creates the slot and imports your history), quit, and then edit that slot here.</p></details>
+    <details><summary>Something looks wrong in-game</summary><p>Restore the files from the backup folder. Please open an issue on GitHub and say which season, episode and choice was involved.</p></details>
+  </section>
+</main>
+
+<div class="savebar" id="savebar" hidden>
+  <span id="saveSummary">Unsaved changes</span>
+  <div class="savebar-actions">
+    <button class="btn ghost" id="discard">Discard</button>
+    <button class="btn" id="download">Download .zip</button>
+    <button class="btn primary" id="saveFolder">Save to folder</button>
+  </div>
+</div>
+
+<dialog id="newDialog">
+  <form method="dialog" class="dialog">
+    <h2>Create a new save</h2>
+    <label>Season
+      <select id="newSeason"></select>
+    </label>
+    <label>Slot number
+      <input type="number" id="newNum" min="1" max="99" value="1">
+    </label>
+    <p class="hint" id="newHint"></p>
+    <div class="dialog-actions">
+      <button class="btn ghost" value="cancel">Cancel</button>
+      <button class="btn primary" value="ok" id="newOk">Create</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<footer>
+  <p>TWD Save Studio is a fan-made tool. It isn't affiliated with or endorsed by Skybound, Telltale or AMC. <i>The Walking Dead</i> and related names belong to their owners. Back up your saves before editing.</p>
+</footer>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
